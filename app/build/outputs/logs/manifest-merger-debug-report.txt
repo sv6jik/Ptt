@@ -1,0 +1,230 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:2:1-53:12
+INJECTED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:2:1-53:12
+INJECTED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:2:1-53:12
+INJECTED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:2:1-53:12
+MERGED from [com.google.android.gms:play-services-nearby:19.5.1] C:\Users\gm\.gradle\caches\8.14.4\transforms\1ea7ab0c288a5eb359f50d7edf01cfba\transformed\play-services-nearby-19.5.1\AndroidManifest.xml:2:1-16:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\49eda97a51c29395e0dd0352b8819f90\transformed\play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\f8378621be7a88377c07e23c2cb36e59\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\3da9b22b47c35c2b40e0081a0378e1e4\transformed\play-services-basement-18.9.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\c7b040fdc60ad0f7827fb609cae2d022\transformed\fragment-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\1135dd27b3b03338f75fb04f1915871f\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\5cf1af16c06e3286ecda577d0873e7c4\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\e7681de5c826c5760f2819152bbbc785\transformed\activity-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\a58720d999d05b1b93adba2f3f541979\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.2.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\a32211345f46950d00b8bb3feba967a0\transformed\core-1.2.0\AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\848a347a0480375e48a104c63650e968\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\a92be51b2d261a1d69a3856902255a89\transformed\lifecycle-runtime-2.1.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\d50320bdfc8629fa31a9efe1f7433e19\transformed\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\3c62011e88e5d8e239c8f6f87e32d241\transformed\savedstate-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\4deccec6725fb84c9127c13fa80b5211\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\29f9cfd28b9aaefd48dd7e23d8e80bef\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\ba2ff2e1c007014465f64454fe80723b\transformed\core-runtime-2.0.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:2:11-69
+uses-feature#android.hardware.microphone
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:4:5-6:35
+	android:required
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:6:9-32
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:5:9-51
+uses-feature#android.hardware.bluetooth
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:8:5-10:36
+	android:required
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:10:9-33
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:9:9-50
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:12:5-71
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:12:22-68
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:13:5-80
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:13:22-77
+uses-permission#android.permission.INTERNET
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:15:5-67
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:15:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:16:5-79
+MERGED from [com.google.android.gms:play-services-nearby:19.5.1] C:\Users\gm\.gradle\caches\8.14.4\transforms\1ea7ab0c288a5eb359f50d7edf01cfba\transformed\play-services-nearby-19.5.1\AndroidManifest.xml:7:5-79
+MERGED from [com.google.android.gms:play-services-nearby:19.5.1] C:\Users\gm\.gradle\caches\8.14.4\transforms\1ea7ab0c288a5eb359f50d7edf01cfba\transformed\play-services-nearby-19.5.1\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:16:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:17:5-76
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:17:22-73
+uses-permission#android.permission.CHANGE_WIFI_STATE
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:18:5-76
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:18:22-73
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:21:5-108
+	android:maxSdkVersion
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:21:79-105
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:21:22-78
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:22:5-133
+	android:maxSdkVersion
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:22:104-130
+	android:minSdkVersion
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:22:77-103
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:22:22-76
+uses-permission#android.permission.BLUETOOTH_ADVERTISE
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:23:5-105
+	android:minSdkVersion
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:23:76-102
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:23:22-75
+uses-permission#android.permission.BLUETOOTH_SCAN
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:24:5-147
+	android:usesPermissionFlags
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:24:98-144
+	android:minSdkVersion
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:24:71-97
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:24:22-70
+uses-permission#android.permission.NEARBY_WIFI_DEVICES
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:25:5-152
+	android:usesPermissionFlags
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:25:103-149
+	android:minSdkVersion
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:25:76-102
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:25:22-75
+uses-permission#android.permission.BLUETOOTH
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:28:5-30:38
+	android:maxSdkVersion
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:30:9-35
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:29:9-52
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:31:5-33:38
+	android:maxSdkVersion
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:33:9-35
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:32:9-58
+uses-permission#android.permission.BLUETOOTH_CONNECT
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:36:5-76
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:36:22-73
+application
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:38:5-52:19
+INJECTED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:38:5-52:19
+MERGED from [com.google.android.gms:play-services-nearby:19.5.1] C:\Users\gm\.gradle\caches\8.14.4\transforms\1ea7ab0c288a5eb359f50d7edf01cfba\transformed\play-services-nearby-19.5.1\AndroidManifest.xml:9:5-14:19
+MERGED from [com.google.android.gms:play-services-nearby:19.5.1] C:\Users\gm\.gradle\caches\8.14.4\transforms\1ea7ab0c288a5eb359f50d7edf01cfba\transformed\play-services-nearby-19.5.1\AndroidManifest.xml:9:5-14:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\49eda97a51c29395e0dd0352b8819f90\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\49eda97a51c29395e0dd0352b8819f90\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\f8378621be7a88377c07e23c2cb36e59\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\f8378621be7a88377c07e23c2cb36e59\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\3da9b22b47c35c2b40e0081a0378e1e4\transformed\play-services-basement-18.9.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\3da9b22b47c35c2b40e0081a0378e1e4\transformed\play-services-basement-18.9.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.core:core:1.2.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\a32211345f46950d00b8bb3feba967a0\transformed\core-1.2.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.core:core:1.2.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\a32211345f46950d00b8bb3feba967a0\transformed\core-1.2.0\AndroidManifest.xml:24:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\848a347a0480375e48a104c63650e968\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\848a347a0480375e48a104c63650e968\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.2.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\a32211345f46950d00b8bb3feba967a0\transformed\core-1.2.0\AndroidManifest.xml:24:18-86
+	android:supportsRtl
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:41:9-35
+	android:label
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:40:9-38
+	android:allowBackup
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:39:9-36
+	android:theme
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:42:9-40
+activity#gr.example.walkietalkie.MainActivity
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:43:9-51:20
+	android:exported
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:46:13-36
+	android:configChanges
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:45:13-74
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:44:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:47:13-50:29
+action#android.intent.action.MAIN
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:48:17-69
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:48:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:49:17-77
+	android:name
+		ADDED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml:49:27-74
+uses-sdk
+INJECTED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml
+INJECTED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.gms:play-services-nearby:19.5.1] C:\Users\gm\.gradle\caches\8.14.4\transforms\1ea7ab0c288a5eb359f50d7edf01cfba\transformed\play-services-nearby-19.5.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-nearby:19.5.1] C:\Users\gm\.gradle\caches\8.14.4\transforms\1ea7ab0c288a5eb359f50d7edf01cfba\transformed\play-services-nearby-19.5.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\49eda97a51c29395e0dd0352b8819f90\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\49eda97a51c29395e0dd0352b8819f90\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\f8378621be7a88377c07e23c2cb36e59\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\f8378621be7a88377c07e23c2cb36e59\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\3da9b22b47c35c2b40e0081a0378e1e4\transformed\play-services-basement-18.9.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\3da9b22b47c35c2b40e0081a0378e1e4\transformed\play-services-basement-18.9.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\c7b040fdc60ad0f7827fb609cae2d022\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\c7b040fdc60ad0f7827fb609cae2d022\transformed\fragment-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\1135dd27b3b03338f75fb04f1915871f\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\1135dd27b3b03338f75fb04f1915871f\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\5cf1af16c06e3286ecda577d0873e7c4\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\5cf1af16c06e3286ecda577d0873e7c4\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\e7681de5c826c5760f2819152bbbc785\transformed\activity-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\e7681de5c826c5760f2819152bbbc785\transformed\activity-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\a58720d999d05b1b93adba2f3f541979\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\a58720d999d05b1b93adba2f3f541979\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.2.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\a32211345f46950d00b8bb3feba967a0\transformed\core-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.2.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\a32211345f46950d00b8bb3feba967a0\transformed\core-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\848a347a0480375e48a104c63650e968\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\848a347a0480375e48a104c63650e968\transformed\versionedparcelable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\a92be51b2d261a1d69a3856902255a89\transformed\lifecycle-runtime-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\a92be51b2d261a1d69a3856902255a89\transformed\lifecycle-runtime-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\d50320bdfc8629fa31a9efe1f7433e19\transformed\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.1.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\d50320bdfc8629fa31a9efe1f7433e19\transformed\lifecycle-viewmodel-2.1.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\3c62011e88e5d8e239c8f6f87e32d241\transformed\savedstate-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\3c62011e88e5d8e239c8f6f87e32d241\transformed\savedstate-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\4deccec6725fb84c9127c13fa80b5211\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\4deccec6725fb84c9127c13fa80b5211\transformed\lifecycle-livedata-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\29f9cfd28b9aaefd48dd7e23d8e80bef\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\29f9cfd28b9aaefd48dd7e23d8e80bef\transformed\lifecycle-livedata-core-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\ba2ff2e1c007014465f64454fe80723b\transformed\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.0.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\ba2ff2e1c007014465f64454fe80723b\transformed\core-runtime-2.0.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\src\main\AndroidManifest.xml
+service#com.google.android.gms.nearby.exposurenotification.WakeUpService
+ADDED from [com.google.android.gms:play-services-nearby:19.5.1] C:\Users\gm\.gradle\caches\8.14.4\transforms\1ea7ab0c288a5eb359f50d7edf01cfba\transformed\play-services-nearby-19.5.1\AndroidManifest.xml:10:9-13:105
+	android:exported
+		ADDED from [com.google.android.gms:play-services-nearby:19.5.1] C:\Users\gm\.gradle\caches\8.14.4\transforms\1ea7ab0c288a5eb359f50d7edf01cfba\transformed\play-services-nearby-19.5.1\AndroidManifest.xml:12:13-36
+	android:permission
+		ADDED from [com.google.android.gms:play-services-nearby:19.5.1] C:\Users\gm\.gradle\caches\8.14.4\transforms\1ea7ab0c288a5eb359f50d7edf01cfba\transformed\play-services-nearby-19.5.1\AndroidManifest.xml:13:13-102
+	android:name
+		ADDED from [com.google.android.gms:play-services-nearby:19.5.1] C:\Users\gm\.gradle\caches\8.14.4\transforms\1ea7ab0c288a5eb359f50d7edf01cfba\transformed\play-services-nearby-19.5.1\AndroidManifest.xml:11:13-92
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\49eda97a51c29395e0dd0352b8819f90\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\49eda97a51c29395e0dd0352b8819f90\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\49eda97a51c29395e0dd0352b8819f90\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\49eda97a51c29395e0dd0352b8819f90\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\3da9b22b47c35c2b40e0081a0378e1e4\transformed\play-services-basement-18.9.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\3da9b22b47c35c2b40e0081a0378e1e4\transformed\play-services-basement-18.9.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] C:\Users\gm\.gradle\caches\8.14.4\transforms\3da9b22b47c35c2b40e0081a0378e1e4\transformed\play-services-basement-18.9.0\AndroidManifest.xml:22:13-58

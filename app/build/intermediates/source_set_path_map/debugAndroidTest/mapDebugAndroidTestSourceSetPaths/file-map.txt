@@ -1,0 +1,4 @@
+gr.example.walkietalkie.test.app-androidTest-0 C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\build\generated\res\resValues\androidTest\debug
+gr.example.walkietalkie.test.app-mergeDebugAndroidTestResources-1 C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+gr.example.walkietalkie.test.app-mergeDebugAndroidTestResources-2 C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+gr.example.walkietalkie.test.app-debugAndroidTest-3 C:\IoT-Lab\Projects\Android\WalkieTalkieAndroid\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
